@@ -3,15 +3,25 @@
 
   ### IGNITE YOUR FLARE
 
-  **Tools for VTubers, virtual performers, and real-time creators.**
+  **Open source tools for creating in games and virtual worlds.**
 </div>
 
-Tailflare is a new team building the infrastructure for the next generation of virtual creators.
+Tailflare makes tools for people who make things in games and virtual worlds: screenshotters, animators, VTubers, modders, and the developers who build for them.
 
-From animation and motion processing to avatar technology and virtual production, we build systems that help people express themselves on the virtual stage.
+## Wraith
 
-Our goal is simple: to help creators bridge the gap between who they are and who they want to be, by giving them the tools to express themselves in real time without friction.
+**More from the games you already own.** A photo studio, tweaks and mods for your single-player Windows games, in one overlay.
 
-Much of our work is still in development, but we're beginning to share the building blocks of our technology. We believe the future of virtual creation is open and interoperable, free from fragmented tools, closed formats, and single-engine ecosystems. 
+- **Studio:** fly the camera, pose characters and take the shot. Pause or slow the world and look around the frozen moment.
+- **Tweaks and mods:** from a slider for one value to whole new features, installed from the Hub in one click.
+- **For makers:** plugins in Zig, C, C++, Rust, C#, JavaScript or Lua, all with the same API, and a workbench for digging into how a game works.
 
-We're just getting started. Follow along as we build.
+Get it at [wraith.io](https://wraith.io). Code is in [tailflare/wraith](https://github.com/tailflare/wraith).
+
+## Links
+
+- [tailflare.com](https://tailflare.com) for devlogs
+- [wraith.io](https://wraith.io) for Wraith, mods and [docs](https://wraith.io/docs)
+- [Bluesky](https://bsky.app/profile/tailflare.com) · [X](https://x.com/tailflare) · [YouTube](https://www.youtube.com/@tailflare) · [Twitch](https://www.twitch.tv/tailflare)
+
+Everything's pre-release, so expect things to change.
