@@ -14,7 +14,7 @@ Everything here is pre-release, so only the latest release gets fixes.
 
 Things like:
 
-- Installing or updating a mod in a way the user didn't agree to, like getting around the Hub's signature or hash checks
+- Installing or updating a mod in a way the user didn't agree to, like getting around wraith.io's signature or hash checks
 - A mod's zip writing files outside its own folder
 - Another user or program on the PC driving Wraith, or the Wraith app, without permission
 - The website: getting into someone else's account, publishing as someone else, or seeing data you shouldn't
@@ -22,6 +22,6 @@ Things like:
 
 ## Not in scope
 
-- **What mods can do.** Plugins run native code inside the game with the same rights as the game. That's what they're for, so only install mods you trust. Report a harmful mod on its page on the [Hub](https://wraith.io) instead, and it'll be pulled.
+- **What mods can do.** Plugins run native code inside the game with the same rights as the game. That's what they're for, so only install mods you trust. Report a harmful mod on its page on [wraith.io](https://wraith.io/mods) instead, and it'll be pulled.
 - **Anti-cheat.** Wraith doesn't hide from it, on purpose, so a game spotting Wraith isn't a bug. See [Anti-cheat](https://wraith.io/anticheat).
 - Problems in a game itself, or in the third-party libraries we use. Report those upstream, though tell us if Wraith makes one worse.

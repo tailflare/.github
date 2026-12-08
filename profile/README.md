@@ -13,7 +13,7 @@ Tailflare makes tools for people who make things in games and virtual worlds: sc
 **More from the games you already own.** A photo studio, tweaks and mods for your single-player Windows games, in one overlay.
 
 - **Studio:** fly the camera, pose characters and take the shot. Pause or slow the world and look around the frozen moment.
-- **Tweaks and mods:** from a slider for one value to whole new features, installed from the Hub in one click.
+- **Tweaks and mods:** from a slider for one value to whole new features, installed from wraith.io in one click.
 - **For makers:** plugins in Zig, C, C++, Rust, C#, JavaScript or Lua, all with the same API, and a workbench for digging into how a game works.
 
 Get it at [wraith.io](https://wraith.io). Code is in [tailflare/wraith](https://github.com/tailflare/wraith).
