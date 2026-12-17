@@ -15,8 +15,6 @@ Everything here is pre-release, so only the latest release gets fixes.
 Things like:
 
 - Installing or updating a mod in a way the user didn't agree to, like getting around wraith.io's signature or hash checks
-- A mod's zip writing files outside its own folder
-- Another user or program on the PC driving Wraith, or the Wraith app, without permission
 - The website: getting into someone else's account, publishing as someone else, or seeing data you shouldn't
 - Memory safety bugs reachable from files, schemas, scripts or the network, in Wraith or in a library like Texzel reading a crafted file
 
